@@ -1,0 +1,14 @@
+/home/najmi/demo-project/csharpProj/bin/Debug/net8.0/csharpProj
+/home/najmi/demo-project/csharpProj/bin/Debug/net8.0/csharpProj.deps.json
+/home/najmi/demo-project/csharpProj/bin/Debug/net8.0/csharpProj.runtimeconfig.json
+/home/najmi/demo-project/csharpProj/bin/Debug/net8.0/csharpProj.dll
+/home/najmi/demo-project/csharpProj/bin/Debug/net8.0/csharpProj.pdb
+/home/najmi/demo-project/csharpProj/obj/Debug/net8.0/csharpProj.GeneratedMSBuildEditorConfig.editorconfig
+/home/najmi/demo-project/csharpProj/obj/Debug/net8.0/csharpProj.AssemblyInfoInputs.cache
+/home/najmi/demo-project/csharpProj/obj/Debug/net8.0/csharpProj.AssemblyInfo.cs
+/home/najmi/demo-project/csharpProj/obj/Debug/net8.0/csharpProj.csproj.CoreCompileInputs.cache
+/home/najmi/demo-project/csharpProj/obj/Debug/net8.0/csharpProj.dll
+/home/najmi/demo-project/csharpProj/obj/Debug/net8.0/refint/csharpProj.dll
+/home/najmi/demo-project/csharpProj/obj/Debug/net8.0/csharpProj.pdb
+/home/najmi/demo-project/csharpProj/obj/Debug/net8.0/csharpProj.genruntimeconfig.cache
+/home/najmi/demo-project/csharpProj/obj/Debug/net8.0/ref/csharpProj.dll
